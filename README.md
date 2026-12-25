@@ -7,7 +7,7 @@ The CLI can be integrated directly in the VSCode plugin of MML in order to acces
 
 ---
 
-ℹ️ **The CLI requires at least Java 17!**
+ℹ️ **The CLI requires at least Java 21!**
 
 ---
 
